@@ -1,3 +1,5 @@
+import styles from "./styles.module.css";
+
 type Props = {
   nome: string;
   fotoUrl: string;
@@ -6,10 +8,12 @@ type Props = {
 
 export default function ProductCard(props: Props) {
   return (
-    <li className="produto">
-      <span className="nome">{props.nome}</span>
-      <img className="foto" src={props.fotoUrl} alt={props.nome} style={{width: 256, height: "auto"}} />
-      <span className="preco">R$ {props.preco}</span>
+    <li className={styles.root}>
+      <span className={styles.nome}>{props.nome}</span>
+      <span className={styles.foto}>
+        <img src={props.fotoUrl} alt={props.nome} style={{width: 256, height: "auto"}} />
+        </span> 
+      <span className={styles.preco}>R$ {props.preco}</span>
     </li>
   );
 }

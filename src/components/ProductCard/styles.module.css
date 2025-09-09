@@ -1,0 +1,29 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ccc;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.nome {
+  font-size: 1.3em;
+  font-weight: 700;
+}
+
+.foto {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.foto img {
+  width: 256px;
+  height: auto;
+}
+
+
+.preco {
+  text-align: center;
+}

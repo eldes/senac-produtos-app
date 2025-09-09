@@ -10,7 +10,7 @@ const produtos: Produto[] = [
   {
     id: 2,
     nome: "Teclado",
-    fotoUrl: "https://b2bleonorashop.vtexassets.com/arquivos,ids/157992/teclado---1820.jpg?v=637698325339870000",
+    fotoUrl: "https://m.media-amazon.com/images/I/61+J3sskSxL._AC_SX679_.jpg",
     preco: 100,
   },
 ];
