@@ -1,4 +1,5 @@
-.produtos .produto img.foto {
-  width: 256px;
-  height: auto;
+body {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
 }
