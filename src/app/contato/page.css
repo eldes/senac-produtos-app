@@ -1,0 +1,12 @@
+.formContato {
+  margin-top: 32px; /*TODO: Definir esse espaço na Page ou main*/
+
+  max-width: 800px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 24px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
