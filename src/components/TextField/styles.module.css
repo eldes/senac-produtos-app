@@ -1,0 +1,18 @@
+.root label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.root label .label {
+  font-size: 0.7em;
+  font-weight: 700;
+}
+
+.root label input {
+  padding: 8px;
+}
+
+.root label textarea {
+  min-height: 180px;
+}
