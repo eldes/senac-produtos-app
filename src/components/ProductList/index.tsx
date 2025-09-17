@@ -19,6 +19,8 @@ export default function ProductList(props: Props) {
   }
 
   return (
-    <ul className={styles.root}>{props.produtos.map(mapear)}</ul>
+    <ul className={styles.root}>
+      {props.produtos.map(mapear)}
+    </ul>
   );
 }

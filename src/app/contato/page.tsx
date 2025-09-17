@@ -1,6 +1,5 @@
 'use client';
 
-import Header from '@/components/Header';
 import './page.css';
 import TextField from '@/components/TextField';
 
